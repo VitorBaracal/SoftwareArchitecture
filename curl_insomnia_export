@@ -1,0 +1,96 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: Scratch Pad
+meta:
+  id: wrk_scratchpad
+  created: 1787007629291
+  modified: 1787007629291
+  description: ""
+collection:
+  - name: Refactor
+    meta:
+      id: fld_ad443542f0214030ad76743887de1627
+      created: 1787010065182
+      modified: 1787010065182
+      sortKey: -1787010065182
+      description: ""
+    children:
+      - url: http://localhost:3001/orders
+        name: Create Order
+        meta:
+          id: req_6cdc9b38b82d422794c3ae513abeeab3
+          created: 1787007647206
+          modified: 1787010074524
+          isPrivate: false
+          description: ""
+          sortKey: -1787010074502
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "customerId": 1,
+              "items": [
+                {
+                  "sku": "mechanical-keyboard",
+                  "quantity": 1,
+                  "unitPrice": 250
+                },
+                {
+                  "sku": "gaming-mouse",
+                  "quantity": 2,
+                  "unitPrice": 100
+                }
+              ]
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.3.1
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:3001/orders/1
+        name: Get Order
+        meta:
+          id: req_b991da9c36374f5a8ac9804a61f87698
+          created: 1787007736254
+          modified: 1787010075691
+          isPrivate: false
+          description: ""
+          sortKey: -1787010074602
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.3.1
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_99d30891da4bdcebc63947a8fc17f076de878684
+    created: 1787007640839
+    modified: 1787007640839
+environments:
+  name: Base Environment
+  meta:
+    id: env_99d30891da4bdcebc63947a8fc17f076de878684
+    created: 1787007640835
+    modified: 1787007640835
+    isPrivate: false
